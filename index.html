@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of a B.Tech 2nd Year Computer Science student. Projects, skills, education, certifications, achievements, and contact." />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="next-hero.css" />
+</head>
+
+<body>
+  <!-- Loading overlay -->
+  <div id="loading" class="loading" aria-live="polite" aria-busy="true">
+    <div class="loading__card">
+      <div class="spinner" role="status" aria-label="Loading" aria-hidden="true"></div>
+      <p class="loading__text">Preparing your portfolio…</p>
+    </div>
+  </div>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navbar -->
+  <header class="navbar" data-sticky>
+    <nav class="nav container" aria-label="Primary navigation">
+      <button class="nav__toggle" type="button" aria-label="Toggle menu" aria-controls="navMenu" aria-expanded="false">
+        <span class="nav__toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav__backdrop" id="navBackdrop" hidden></div>
+      <div class="nav__menu" id="navMenu" role="navigation" aria-label="Mobile navigation" tabindex="-1">
+        <a class="nav__link" href="#home" data-nav>Home</a>
+
+        <a class="nav__link" href="#about" data-nav>About</a>
+        <a class="nav__link" href="#skills" data-nav>Skills</a>
+        <a class="nav__link" href="#projects" data-nav>Projects</a>
+        <a class="nav__link" href="#education" data-nav>Education</a>
+        <a class="nav__link" href="#certifications" data-nav>Certifications</a>
+        <a class="nav__link" href="#achievements" data-nav>Achievements</a>
+        <a class="nav__link" href="#contact" data-nav>Contact</a>
+
+        <div class="nav__actions">
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">
+            <span class="icon-btn__icon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero hero--premium">
+      <div class="container hero__grid">
+        <div class="hero__content hero__content--premium" data-reveal>
+          <div class="pill pill--premium" aria-label="Status"></div>
+
+          <h1 class="hero__title hero__title--premium">
+            Hi, I'm <span class="hero__accent">Buchipalli Divyasree</span>.
+          </h1>
+
+          <p class="hero__subtitle hero__subtitle--premium">
+            I'm a Dedicated B.Tech 3rd Year CSE(Artificial Intellegence and Machine Learning) Student ,Aspiring Python Full Stack Developer as well as Data Analyst,Enthusiast Web Developer.
+          </p>
+
+          <p class="hero__tagline hero__tagline--premium">
+            Currently learning <span class="text-glow">Data Analytics </span>, <span class="text-glow">SQL</span>, <span class="text-glow">AI tools & New Technologies</span>
+          </p>
+
+          <div class="hero__cta hero__cta--premium" role="group" aria-label="Call to action">
+            <a class="btn btn--primary btn--rounded" href="#projects">View Projects</a>
+            <a class="btn btn--ghost btn--rounded" href="Buchipalli Divyasree _ Resume.pdf" id="resumeBtn" target="_blank" rel="noopener noreferrer">Resume</a>
+          </div>
+
+          <div class="hero__social hero__social--premium" aria-label="Social links">
+            <a class="social-btn" href="https://github.com/Divyasree518" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img class="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">
+              <span class="social-btn__label">GitHub</span>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/divyasree-buchipalli-146a15344" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <span class="social-btn__icon" aria-hidden="true">in</span>
+              <span class="social-btn__label">LinkedIn</span>
+            </a>
+
+            <a class="social-btn" href="mailto:buchipallidivyasree@gmail.com" aria-label="Email">
+              <span class="social-btn__icon" aria-hidden="true">✉</span>
+              <span class="social-btn__label">Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual hero__visual--premium" data-reveal>
+          <div class="glass hero-card hero-card--premium" aria-label="Profile">
+            <div class="hero-card__frame" aria-hidden="true"></div>
+            <button class="hero-avatar" type="button" aria-label="Open profile image" onclick="window.open('Divyaimage.jpeg','_blank')">
+              <img class="hero-avatar__img" src="Divyaimage.jpeg" alt="Profile picture of Buchipalli Divyasree" loading="eager" />
+            </button>
+
+            <div class="hero-badges" aria-label="Highlights">
+              <div class="badge">
+                <span class="badge__icon" aria-hidden="true">&nbsp;</span>
+<span class="badge__text"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="orb orb--1 orb--premium" aria-hidden="true"></div>
+          <div class="orb orb--2 orb--premium" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="hero__wave" aria-hidden="true"></div>
+    </section>
+
+
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">About Me</h2>
+        <p class="section__subtitle">Student • Builder • Problem solver</p>
+      </div>
+
+      <div class="container grid-2">
+        <div class="glass" data-reveal>
+          <h3 class="card-title">Educational Background</h3>
+          <p class="muted">
+            Pursuing B.Tech in CSE with Artificial intellegence and Machine Learning.(3rd year). Strengthening fundamentals in programming, data structures,
+            and practical software development.
+          </p>
+          <ul class="list">
+            <li><span class="list__tick" aria-hidden="true">✓</span> Strong grasp of Computer Science core concepts</li>
+            <li><span class="list__tick" aria-hidden="true">✓</span> Consistent practice with coding challenges</li>
+            <li><span class="list__tick" aria-hidden="true">✓</span> Building projects to apply learning</li>
+          </ul>
+        </div>
+
+        <div class="glass" data-reveal>
+          <h3 class="card-title">Career Goals & Interests</h3>
+          <div class="chip-wrap" aria-label="Technical interests">
+            <span class="chip">Web Development</span>
+            <span class="chip">Backend Basics</span>
+            <span class="chip">DSA</span>
+            <span class="chip">PowerBI</span>
+            <span class="chip">UI/UX Engineering</span>
+          </div>
+
+          <p class="muted" style="margin-top: 14px;">
+            My goal is to become a Python Full Stack Developer as well as Data Analyst.
+          </p>
+
+          <h4 class="subheading">Personal Strengths</h4>
+          <div class="strengths">
+            <div class="strength">
+              <span class="strength__icon" aria-hidden="true">💡</span>
+              <p class="strength__text">Curiosity & continuous learning</p>
+            </div>
+            <div class="strength">
+              <span class="strength__icon" aria-hidden="true">🤝</span>
+              <p class="strength__text">Team collaboration</p>
+            </div>
+            <div class="strength">
+              <span class="strength__icon" aria-hidden="true">🎯</span>
+              <p class="strength__text">Goal-oriented execution</p>
+            </div>
+            <div class="strength">
+              <span class="strength__icon" aria-hidden="true">👍</span>
+              <p class="strength__text">Self Motivator</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">Skills</h2>
+        <p class="section__subtitle">Modern stack with fundamentals</p>
+      </div>
+
+      <div class="container" aria-label="Skills">
+        <div class="skills-sections">
+          <h3 class="skills-section-title">Programming Languages</h3>
+          <div class="skills-grid">
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" aria-hidden="true">Python</h3>
+                <span class="skill-card__percent" data-percent="80">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+                <span class="progress__bar" style="--w:80%" data-bar></span>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="skills-section-title" style="margin-top:18px;">Databases</h3>
+          <div class="skills-grid">
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+<img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" aria-hidden="true"><span class="mysql-bold">MySQL</span></h3>
+                <span class="skill-card__percent" data-percent="78">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78">
+                <span class="progress__bar" style="--w:78%" data-bar></span>
+              </div>
+            </article>
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="" aria-hidden="true">MongoDB</h3>
+                <span class="skill-card__percent" data-percent="80">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+                <span class="progress__bar" style="--w:80%" data-bar></span>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="skills-section-title" style="margin-top:18px;">Data Analytics</h3>
+          <div class="skills-grid">
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/powerbi.svg" alt="" aria-hidden="true">Power BI</h3>
+                <span class="skill-card__percent" data-percent="75">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
+                <span class="progress__bar" style="--w:75%" data-bar></span>
+              </div>
+            </article>
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/microsoftexcel.svg" alt="" aria-hidden="true">MS Excel</h3>
+                <span class="skill-card__percent" data-percent="82">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82">
+                <span class="progress__bar" style="--w:82%" data-bar></span>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="skills-section-title" style="margin-top:18px;">Tools</h3>
+          <div class="skills-grid">
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">Git &amp; GitHub</h3>
+                <span class="skill-card__percent" data-percent="84">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84">
+                <span class="progress__bar" style="--w:84%" data-bar></span>
+              </div>
+            </article>
+
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="" aria-hidden="true">VS Code</h3>
+                <span class="skill-card__percent" data-percent="80">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+                <span class="progress__bar" style="--w:80%" data-bar></span>
+              </div>
+            </article>
+          </div>
+
+
+          <h3 class="skills-section-title" style="margin-top:18px;">Web Technologies</h3>
+          <div class="skills-grid">
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" aria-hidden="true">HTML</h3>
+                <span class="skill-card__percent" data-percent="90">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+                <span class="progress__bar" style="--w:90%" data-bar></span>
+              </div>
+            </article>
+            <article class="skill-card" data-reveal>
+              <div class="skill-card__top">
+                <h3 class="skill-card__title"><img class="skill-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" aria-hidden="true">CSS</h3>
+                <span class="skill-card__percent" data-percent="88">0%</span>
+              </div>
+              <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88">
+                <span class="progress__bar" style="--w:88%" data-bar></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">Projects</h2>
+        <p class="section__subtitle">Selected work with real outcomes</p>
+      </div>
+
+      <div class="container projects-grid" aria-label="Projects">
+        <article class="project-card project-card--featured" data-reveal>
+          <div class="project-card__media project-card__media--library" aria-label="Smart Library Management System preview">
+            <img class="project-card__media-img" src="library.jpg" alt="" aria-hidden="true">
+          </div>
+
+          <div class="project-card__body">
+            <h3 class="project-card__title">Smart Library Management System</h3>
+
+
+            <p class="project-card__desc muted">
+              A web-based Library Management System developed to efficiently manage books, student records, book issuing, returns, and inventory tracking. The system helps librarians reduce manual work and improve library operations through a user-friendly interface.
+            </p>
+
+            <div class="tags" aria-label="Technologies used">
+              <span class="tag">MongoDB</span>
+              <span class="tag">Express</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MERN stack</span>
+            </div>
+
+            <div class="project-card__actions">
+              <a class="btn btn--mini" href="https://lms-1-auxd.onrender.com" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🌐</span> Live Demo</a>
+              <a class="btn btn--mini btn--primary" href="https://github.com/Divyasree518/LMS.git" target="_blank" rel="noopener noreferrer"><img class="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__media project-card__media--portfolio" aria-label="Personal Portfolio preview">
+            <img class="project-card__media-img" src="port.jpg" alt="" aria-hidden="true">
+          </div>
+
+          <div class="project-card__body">
+            <h3 class="project-card__title">Personal Portfolio (This Website)</h3>
+
+            <p class="project-card__desc muted">
+              Built a responsive portfolio website showcasing projects, skills, education, and contact details with a modern UI.
+            </p>
+
+            <div class="tags" aria-label="Technologies used">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+
+            <div class="project-card__actions">
+              <a class="btn btn--mini" href="#" onclick="return false;"><span aria-hidden="true">🌐</span> Live Demo</a>
+              <a class="btn btn--mini btn--primary" href="#" onclick="return false;"><img class="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__media project-card__media--seven-segment" aria-label="Seven Segment Display preview">
+            <img class="project-card__media-img" src="sevensegment.jpg" alt="" aria-hidden="true">
+          </div>
+
+          <div class="project-card__body">
+            <h3 class="project-card__title">Seven Segment Display</h3>
+
+            <p class="project-card__desc muted">
+              Created an interactive seven segment display project to show numeric output using simple digital display logic and a clean visual interface.
+            </p>
+
+            <div class="tags" aria-label="Technologies used">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Digital Logic</span>
+            </div>
+
+            <div class="project-card__actions">
+              <a class="btn btn--mini" href="https://seven-segment-led-display.onrender.com" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🌐</span> Live Demo</a>
+              <a class="btn btn--mini btn--primary" href="https://github.com/Divyasree518/Seven-Segment-LED-Display" target="_blank" rel="noopener noreferrer"><img class="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Education timeline -->
+    <section id="education" class="section section--alt">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">Education</h2>
+        <p class="section__subtitle">A timeline of academic growth</p>
+      </div>
+
+      <div class="container timeline" data-reveal>
+        <div class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content glass">
+            <h3 class="timeline__title">State Board Of Secondary Education(SSC)</h3>
+            <div class="timeline__details muted">
+              <p>ZP High School</p>
+              <p><span>CGPA:</span> 78.3</p>
+              <p><span>Timespan:</span> 2021 - 2022</p>
+            </div>
+            <p class="muted">Consistent performance and foundational learning across subjects.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content glass">
+            <h3 class="timeline__title">Diploma in Computer Engineering</h3>
+            <div class="timeline__details muted">
+              <p>Vemu Institute Of Technology</p>
+              <p><span>CGPA:</span> 93.17</p>
+              <p><span>Timespan:</span> 2022 - 2025</p>
+            </div>
+            <p class="muted">Built strong analytical skills, and early programming exposure.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content glass">
+            <h3 class="timeline__title">Bachelor Of Technology-CSE(AIML)</h3>
+            <div class="timeline__details muted">
+              <p>Vemu Institute Of Technology</p>
+              <p><span>CGPA:</span> 9.55</p>
+              <p><span>Timespan:</span> 2025 - 2028, Present, 3rd Year</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">Certifications</h2>
+        <p class="section__subtitle">Courses & credentials</p>
+      </div>
+
+      <div class="container cards-grid" aria-label="Certifications">
+        <article class="cert-card glass" data-reveal>
+          <a class="cert-card__image-link" href="sql-certificate.jpg" target="_blank" rel="noopener" aria-label="Open Introduction to SQL certificate">
+            <img class="cert-card__image" src="sql-certificate.jpg" alt="Introduction to SQL certificate" loading="lazy">
+          </a>
+          <h3 class="cert-card__title">Introduction to SQL</h3>
+          <p class="cert-card__org muted">Simplilearn</p>
+          <p class="cert-card__date">2026</p>
+        </article>
+        <article class="cert-card glass" data-reveal>
+          <a class="cert-card__image-link" href="powerbi-certificate.jpg" target="_blank" rel="noopener" aria-label="Open PowerBi for Beginners certificate">
+            <img class="cert-card__image" src="powerbi-certificate.jpg" alt="PowerBi for Beginners certificate" loading="lazy">
+          </a>
+          <h3 class="cert-card__title">PowerBi for Beginners</h3>
+          <p class="cert-card__org muted">Microsoft collab with Simplilearn Skillup</p>
+          <p class="cert-card__date">2026</p>
+        </article>
+        <article class="cert-card glass" data-reveal>
+          <a class="cert-card__image-link" href="excel-certificate.jpg" target="_blank" rel="noopener" aria-label="Open Introduction to MS Excel certificate">
+            <img class="cert-card__image" src="excel-certificate.jpg" alt="Introduction to MS Excel certificate" loading="lazy">
+          </a>
+          <h3 class="cert-card__title">Introduction to MS Excel</h3>
+          <p class="cert-card__org muted">Simplilearn Skillup</p>
+          <p class="cert-card__date">2026</p>
+        </article>
+        <article class="cert-card glass" data-reveal>
+          <a class="cert-card__image-link" href="nlp.jpg" target="_blank" rel="noopener" aria-label="Open Introduction to NLP certificate">
+            <img class="cert-card__image" src="nlp.jpg" alt="Introduction to NLP certificate" loading="lazy">
+          </a>
+          <h3 class="cert-card__title">Introduction to NLP</h3>
+          <p class="cert-card__org muted">Infosys Springboard</p>
+          <p class="cert-card__date">2026</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="section section--alt">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">Achievements</h2>
+        <p class="section__subtitle">Impact through practice</p>
+      </div>
+
+      <div class="container achievements-grid" aria-label="Achievements">
+        <article class="ach-card glass" data-reveal>
+          <h3 class="ach-card__title">Coding Achievements</h3>
+          <ul class="list">
+            <li><span class="list__tick" aria-hidden="true">✓</span>Runner up in "QuerClash" conducted by SV University Tirupathi.</li>
+          </ul>
+
+          <div class="ach-card__media">
+            <a href="Acheive.jpeg" target="_blank" rel="noopener noreferrer" class="ach-card__media-link" aria-label="Open QuerClash runner up image">
+              <img class="ach-card__media-img" src="Acheive.jpeg" alt="QuerClash runner up achievement" loading="lazy" />
+            </a>
+          </div>
+
+          <style>
+            .ach-card__media{margin-top:14px;}
+            .ach-card__media-link{display:block;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+            .ach-card__media-img{width:100%;height:auto;display:block;object-fit:cover}
+          </style>
+        </article>
+
+        <article class="ach-card glass" data-reveal>
+          <h3 class="ach-card__title">Hackathons</h3>
+          <ul class="list">
+            <li><span class="list__tick" aria-hidden="true">✓</span> Built prototypes and presented solutions</li>
+            <li><span class="list__tick" aria-hidden="true">✓</span> Collaborated with team members for rapid delivery</li>
+          </ul>
+        </article>
+
+        <article class="ach-card glass" data-reveal>
+          <h3 class="ach-card__title">Academic Accomplishments</h3>
+          <ul class="list">
+            <li><span class="list__tick" aria-hidden="true">✓</span> Strong semester performance</li>
+            <li><span class="list__tick" aria-hidden="true">✓</span> Workshop participation & technical presentations</li>
+          </ul>
+
+          <div class="ach-card__media">
+            <a href="Academic.jpg" target="_blank" rel="noopener noreferrer" class="ach-card__media-link" aria-label="Open Academic Accomplishments image">
+              <img class="ach-card__media-img" src="Academic.jpg" alt="Academic Accomplishments" loading="lazy" />
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container section__head" data-reveal>
+        <h2 class="section__title">Contact</h2>
+        <p class="section__subtitle">Let’s connect</p>
+      </div>
+
+      <div class="container contact-grid">
+        <div class="glass" data-reveal>
+          <h3 class="card-title">Get in touch</h3>
+          <p class="muted">Send a message—I'll respond as soon as possible.</p>
+
+          <form class="form" id="contactForm" novalidate>
+            <div class="form__row">
+              <label class="label" for="name">Name</label>
+              <input class="input" id="name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+            </div>
+
+            <div class="form__row">
+              <label class="label" for="email">Email</label>
+              <input class="input" id="email" name="email" type="email" autocomplete="email" required placeholder="buchipallidivyasree@gmail.com" />
+            </div>
+
+            <div class="form__row">
+              <label class="label" for="message">Message</label>
+              <textarea class="input textarea" id="message" name="message" rows="5" required placeholder="How can I help?"></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">
+              <span class="btn__glow" aria-hidden="true"></span>
+              Send Message
+            </button>
+
+            <p class="form__note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="glass" data-reveal>
+          <h3 class="card-title">Direct contact</h3>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">✉️</span>
+              <div>
+                <p class="contact-item__label">Email</p>
+                <a class="contact-item__value" href="mailto:buchipallidivyasree@gmail.com">buchipallidivyasree@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">📞</span>
+              <div>
+                <p class="contact-item__label">Phone</p>
+                <a class="contact-item__value" href="tel:+10000000000">8374006812</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">📍</span>
+              <div>
+                <p class="contact-item__label">Location</p>
+                <p class="contact-item__value">Mulakalacheruvu, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider" aria-hidden="true"></div>
+
+          <h4 class="subheading">Social</h4>
+          <div class="social" aria-label="Social links">
+            <a class="social__link" href="https://www.linkedin.com/in/divyasree-buchipalli-146a15344" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <span class="social__icon" aria-hidden="true">in</span>
+              LinkedIn
+            </a>
+            <a class="social__link" href="https://github.com/Divyasree518" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img class="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">
+              GitHub
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container footer__shell">
+      <div class="container footer__grid">
+        <!-- Left: profile -->
+        <div class="footer__brand">
+          <div class="footer__profile">
+<img
+              class="footer__avatar"
+              src="Divyaimage.jpeg"
+              alt="Profile picture of Buchipalli Divyasree"
+              loading="eager"
+            />
+            <div>
+              <p class="footer__title">Buchipalli Divyasree</p>
+<p class="footer__muted">B.Tech Computer Science Student</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center: quick links -->
+        <div>
+          <p class="footer__heading">Quick Links</p>
+          <div class="footer__links">
+            <a href="#home" class="footer__link" data-nav>Home</a>
+            <a href="#about" class="footer__link" data-nav>About</a>
+            <a href="#skills" class="footer__link" data-nav>Skills</a>
+            <a href="#projects" class="footer__link" data-nav>Projects</a>
+            <a href="#education" class="footer__link" data-nav>Education</a>
+            <a href="#contact" class="footer__link" data-nav>Contact</a>
+          </div>
+        </div>
+
+        <!-- Right: social + contact -->
+        <div>
+          <p class="footer__heading">Connect</p>
+
+          <div class="social" aria-label="Social links">
+            <a class="social__link" href="https://www.linkedin.com/in/divyasree-buchipalli-146a15344" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <span class="social__icon" aria-hidden="true">in</span>
+              LinkedIn
+            </a>
+            <a class="social__link" href="https://github.com/Divyasree518" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img class="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" aria-hidden="true">
+              GitHub
+            </a>
+
+          </div>
+
+          <div class="footer__contact" aria-label="Direct contact">
+            <a class="footer__contact-link" href="mailto:buchipallidivyasree@gmail.com" aria-label="Email">
+              <span class="footer__contact-icon" aria-hidden="true">✉️</span>
+              <span>buchipallidivyasree@gmail.com</span>
+            </a>
+
+            <a class="footer__contact-link" href="tel:8374006812" aria-label="Phone">
+              <span class="footer__contact-icon" aria-hidden="true">📞</span>
+              <span>8374006812</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <p class="footer__copyright">© <span id="year"></span> Buchipalli Divyasree. All Rights Reserved.</p>
+          <button class="to-top" type="button" id="toTop" aria-label="Scroll to top">
+            ↑
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+

@@ -1,18 +1,57 @@
 /* Portfolio JS: theme toggle, loading, smooth reveals, active nav, progress bars, contact form, scroll-to-top */
 
+// Fail-safe: remove the loading overlay even if the rest of JS throws.
+// This prevents the overlay from blocking navigation clicks.
+(() => {
+  try {
+    const loadingEl = document.getElementById('loading');
+    const hide = () => {
+      if (!loadingEl) return;
+      if (loadingEl.dataset.hidden === 'true') return;
+      loadingEl.dataset.hidden = 'true';
+      loadingEl.style.opacity = '0';
+      loadingEl.style.transition = 'opacity 400ms ease';
+      setTimeout(() => loadingEl.remove(), 420);
+    };
+
+    // Remove on DOMContentLoaded + load.
+    window.addEventListener('DOMContentLoaded', hide, { once: true });
+    window.addEventListener('load', hide, { once: true });
+
+    // Extra fallback: if something goes wrong, never keep the overlay forever.
+    setTimeout(hide, 5000);
+  } catch {
+    // no-op
+  }
+})();
+
 (function () {
   const root = document.documentElement;
 
   // Loading animation
   const loading = document.getElementById('loading');
-  window.addEventListener('load', () => {
+
+  const hideLoading = () => {
     if (!loading) return;
+
+    // Prevent removing twice
+    if (loading.dataset.hidden === 'true') return;
+    loading.dataset.hidden = 'true';
+
     setTimeout(() => {
       loading.style.opacity = '0';
       loading.style.transition = 'opacity 400ms ease';
       setTimeout(() => loading.remove(), 420);
-    }, 450);
-  });
+    }, 150);
+  };
+
+  // DOMContentLoaded: remove overlay early so it doesn't block clicks.
+  window.addEventListener('DOMContentLoaded', hideLoading, { once: true });
+
+  // load: fallback for any edge cases.
+  window.addEventListener('load', hideLoading, { once: true });
+
+
 
   // Theme toggle
   const themeToggle = document.getElementById('themeToggle');
